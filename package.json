@@ -1,5 +1,5 @@
 {
-  "name": "astrolus",
+  "name": "tangerinetech.in",
   "version": "0.0.1",
   "private": true,
   "scripts": {
@@ -10,9 +10,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^1.1.5"
-  },
-  "devDependencies": {
-    "@astrojs/tailwind": "^1.0.0"
+    "astro": "^5.0.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0"
   }
 }
